@@ -1,0 +1,125 @@
+﻿# =============================
+# DLPT Project .gitignore
+# =============================
+# This file ignores build artifacts, user-specific IDE settings, temporary files,
+# and other generated content for a .NET console app using Rider/JetBrains tools and Docker.
+# Adjust as needed for future additions (web, tests, packaging, secrets).
+
+# --- Core build artifacts ---
+bin/
+obj/
+**/bin/
+**/obj/
+
+# --- VS / MSBuild caches ---
+.vs/
+*.user
+*.rsuser
+*.suo
+*.cache
+*.pdb
+
+# --- JetBrains Rider / IntelliJ IDEA ---
+.idea/
+*.iml
+# Rider workspace data
+*.iws
+# Local shelf / workspace metadata
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/libraries
+.idea/**/gradle.xml
+.idea/**/modules.xml
+.idea/**/httpRequests
+.idea/**/dataSources/
+.idea/**/dataSources.local.xml
+
+# --- NuGet ---
+*.nupkg
+# Optional: package lock artifacts
+project.lock.json
+# Generated during restore
+**/packages/*
+# If using a global packages folder leave it unignored
+
+# --- Logs & diagnostics ---
+*.log
+logs/
+
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Temp & backups ---
+*.tmp
+*.temp
+*.bak
+*.swp
+*.orig
+
+# --- Coverage / reports ---
+coverage/
+*.coverage
+*.coveragexml
+TestResults/
+
+# --- Configuration & secrets (untracked) ---
+.env
+.env.*
+*.env
+secrets.json
+appsettings.Local.json
+
+# --- Docker artifacts ---
+# Ignore local Compose override and volume directories (add if created)
+docker-compose.override.yml
+# Named volumes (if materialized locally)
+volumes/
+
+# --- SQL dumps / backups you don't want tracked ---
+*.sql.bak
+*.sql.dump
+
+# --- Misc build outputs ---
+*.dll
+*.exe
+*.exe.config
+*.dll.config
+*.config.backup
+
+# --- Generated code (already inside obj but just in case) ---
+AssemblyInfo.cs
+
+# --- Node / front-end (future proofing) ---
+node_modules/
+*.tsbuildinfo
+
+# --- Tools state ---
+.rider/        
+
+# --- JetBrains Fleet (if used) ---
+.fleet/
+
+# --- Ignore IDE HTTP requests scratch files ---
+httpRequests/
+
+# --- Prevent committing large data test fixtures ---
+/data/
+*.csv
+*.xlsx
+
+# --- Git merge conflict backups ---
+*.orig
+
+# --- Containers & runtime ---
+*.container
+
+# --- Other potentially noisy directories ---
+/tmp/
+.temp/
+
+# END

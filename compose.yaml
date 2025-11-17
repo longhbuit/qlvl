@@ -1,0 +1,7 @@
+﻿services:
+  dlpt:
+    image: dlpt
+    build:
+      context: .
+      dockerfile: DLPT/Dockerfile
+
